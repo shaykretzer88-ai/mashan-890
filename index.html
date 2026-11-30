@@ -14,241 +14,77 @@
 
 <style>
 
-:root {
+:root{--red:#b5222d;--dark:#252525;--muted:#777;--bg:#f5f5f6}
 
-  --red: #b5222d;
+*{box-sizing:border-box}
 
-  --dark: #252525;
+body{margin:0;font-family:Arial,sans-serif;background:var(--bg);color:var(--dark)}
 
-  --muted: #777;
+header{background:white;padding:25px 20px 22px;border-bottom:4px solid var(--red)}
 
-  --bg: #f5f5f6;
+.top,main{max-width:850px;margin:auto}
 
-}
+.eyebrow{color:var(--red);font-weight:bold;font-size:13px}
 
-* { box-sizing: border-box; }
+h1{margin:12px 0 5px;font-size:30px}
 
-body {
+header p{color:var(--muted);margin:0}
 
-  margin: 0;
+main{padding:22px 16px 45px}
 
-  font-family: Arial, sans-serif;
+.welcome{background:var(--dark);color:white;padding:23px;border-radius:18px;margin-bottom:22px}
 
-  background: var(--bg);
+.welcome h2{margin:0 0 8px;font-size:23px}
 
-  color: var(--dark);
+.welcome p{margin:0;color:#ddd;line-height:1.6}
 
-}
+.search,.field{width:100%;padding:14px;border:1px solid #ddd;border-radius:12px;font-size:16px;margin-bottom:14px;background:white}
 
-header {
+.section-title{font-size:19px;margin:0 0 14px}
 
-  background: white;
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
 
-  padding: 25px 20px 22px;
+.card,.content-card{background:white;border-radius:14px;padding:18px 14px;border:1px solid #eee}
 
-  border-bottom: 4px solid var(--red);
+.card{min-height:125px}
 
-}
+.symbol{font-size:25px}
 
-.top {
+.card h3{margin:10px 0 6px;font-size:17px}
 
-  max-width: 850px;
+.card p,.content-card p{color:var(--muted);font-size:14px;line-height:1.6;margin:0;white-space:pre-wrap}
 
-  margin: auto;
+.notice{margin-top:25px;padding:17px;background:white;border-right:4px solid var(--red);border-radius:10px;font-size:14px;line-height:1.6}
 
-}
+.content-area{margin-top:25px}
 
-.eyebrow {
+.content-card{margin-bottom:12px}
 
-  color: var(--red);
+.content-card h3{margin:8px 0}
 
-  font-weight: bold;
+.content-category{color:var(--red);font-size:12px;font-weight:bold}
 
-  font-size: 13px;
+button{border:0;border-radius:10px;padding:12px 16px;background:var(--red);color:white;font-size:15px;cursor:pointer;margin:4px}
 
-}
+button.secondary{background:#555}
 
-h1 {
+button.light{background:#eee;color:#222}
 
-  margin: 12px 0 5px;
+.admin-link{display:inline-block;margin-top:12px;color:#777;font-size:12px;text-decoration:underline}
 
-  font-size: 30px;
+.panel{background:white;border:1px solid #eee;border-radius:14px;padding:18px;margin-top:22px}
 
-}
+.panel h2{margin-top:0}
 
-header p {
+.hidden{display:none}
 
-  color: var(--muted);
+.admin-item{border-top:1px solid #eee;padding:12px 0}
 
-  margin: 0;
+.status{font-size:13px;color:#777}
 
-}
+footer{text-align:center;padding:25px;color:#888;font-size:12px}
 
-main {
-
-  max-width: 850px;
-
-  margin: auto;
-
-  padding: 22px 16px 45px;
-
-}
-
-.welcome {
-
-  background: var(--dark);
-
-  color: white;
-
-  padding: 23px;
-
-  border-radius: 18px;
-
-  margin-bottom: 22px;
-
-}
-
-.welcome h2 {
-
-  margin: 0 0 8px;
-
-  font-size: 23px;
-
-}
-
-.welcome p {
-
-  margin: 0;
-
-  color: #ddd;
-
-  line-height: 1.6;
-
-}
-
-.search {
-
-  width: 100%;
-
-  padding: 16px;
-
-  border: 1px solid #ddd;
-
-  border-radius: 12px;
-
-  font-size: 16px;
-
-  margin-bottom: 25px;
-
-  background: white;
-
-}
-
-.section-title {
-
-  font-size: 19px;
-
-  margin: 0 0 14px;
-
-}
-
-.grid {
-
-  display: grid;
-
-  grid-template-columns: repeat(2, 1fr);
-
-  gap: 12px;
-
-}
-
-.card {
-
-  background: white;
-
-  border-radius: 14px;
-
-  padding: 18px 14px;
-
-  border: 1px solid #eee;
-
-  min-height: 125px;
-
-}
-
-.symbol {
-
-  font-size: 25px;
-
-}
-
-.card h3 {
-
-  margin: 10px 0 6px;
-
-  font-size: 17px;
-
-}
-
-.card p {
-
-  color: var(--muted);
-
-  font-size: 13px;
-
-  line-height: 1.5;
-
-  margin: 0;
-
-}
-
-.card a {
-
-  color: inherit;
-
-  text-decoration: none;
-
-}
-
-.notice {
-
-  margin-top: 25px;
-
-  padding: 17px;
-
-  background: #fff;
-
-  border-right: 4px solid var(--red);
-
-  border-radius: 10px;
-
-  font-size: 14px;
-
-  line-height: 1.6;
-
-}
-
-footer {
-
-  text-align: center;
-
-  padding: 25px;
-
-  color: #888;
-
-  font-size: 12px;
-
-}
-
-@media (max-width: 420px) {
-
-  h1 { font-size: 26px; }
-
-  .grid { gap: 9px; }
-
-  .card { padding: 15px 11px; }
-
-}
+@media(max-width:420px){h1{font-size:26px}.grid{gap:9px}.card{padding:15px 11px}}
 
 </style>
 
@@ -258,159 +94,475 @@ footer {
 
 <header>
 
-  <div class="top">
+<div class="top">
 
-    <div class="eyebrow">גדוד 890 | חטיבת הצנחנים</div>
+<div class="eyebrow">גדוד 890 | חטיבת הצנחנים</div>
 
-    <h1>890 | משא״ן בכיס</h1>
+<h1>890 | משא״ן בכיס</h1>
 
-    <p>כל המידע, הכלים והמענה במקום אחד</p>
+<p>כל המידע, הכלים והמענה במקום אחד</p>
 
-  </div>
+</div>
 
 </header>
 
 <main>
 
-  <section class="welcome">
+<section class="welcome">
 
-    <h2>ברוכים הבאים 👋</h2>
+<h2>ברוכים הבאים 👋</h2>
 
-    <p>המרכז הדיגיטלי של משרד המשא״ן בגדוד 890.
+<p>המרכז הדיגיטלי של משרד המשא״ן בגדוד 890.
 
-    כאן תוכלו למצוא מידע שימושי, תהליכים, טפסים ומענה לשאלות.</p>
+כאן תוכלו למצוא מידע שימושי, תהליכים, טפסים ומענה לשאלות.</p>
 
-  </section>
+</section>
 
-  <input class="search" id="search"
+<input class="search" id="search" placeholder="🔍 חיפוש מידע באתר...">
 
-    placeholder="🔍 חיפוש מידע באתר..."
+<h2 class="section-title">מרכזי המידע</h2>
 
-    oninput="searchCards()">
+<section class="grid" id="cards">
 
-  <h2 class="section-title">מרכזי המידע</h2>
+<article class="card"><div class="symbol">👤</div><h3>פרט ותנאי שירות</h3><p>מידע על זכויות, חופשות ותנאי שירות</p></article>
 
-  <section class="grid" id="cards">
+<article class="card"><div class="symbol">📋</div><h3>שלישות</h3><p>כוח אדם, שיבוצים ותהליכים מנהלתיים</p></article>
 
-    <article class="card">
+<article class="card"><div class="symbol">🎖️</div><h3>סגל וקצינים</h3><p>דרגות, קידומים ותהליכי שירות</p></article>
 
-      <div class="symbol">👤</div>
+<article class="card"><div class="symbol">🏁</div><h3>שחרור</h3><p>הכנה לשחרור, מענקים וזכויות</p></article>
 
-      <h3>פרט ותנאי שירות</h3>
+<article class="card"><div class="symbol">📁</div><h3>טפסים ומסמכים</h3><p>טפסים וקבצים שימושיים להורדה</p></article>
 
-      <p>מידע על זכויות, חופשות ותנאי שירות</p>
+<article class="card"><div class="symbol">🧭</div><h3>מידע למפקד</h3><p>מדריכים, תהליכים ומשימות</p></article>
 
-    </article>
+<article class="card"><div class="symbol">📞</div><h3>אנשי קשר</h3><p>בעלי תפקידים ודרכי התקשרות</p></article>
 
-    <article class="card">
+<article class="card"><div class="symbol">❔</div><h3>שאלות נפוצות</h3><p>תשובות לשאלות שחוזרות על עצמן</p></article>
 
-      <div class="symbol">📋</div>
+</section>
 
-      <h3>שלישות</h3>
+<section class="content-area" id="publishedArea">
 
-      <p>כוח אדם, שיבוצים ותהליכים מנהלתיים</p>
+<h2 class="section-title">מידע ועדכונים</h2>
 
-    </article>
+<div id="publishedContent"><p class="status">טוען תכנים...</p></div>
 
-    <article class="card">
+</section>
 
-      <div class="symbol">🎖️</div>
+<div class="notice">
 
-      <h3>סגל וקצינים</h3>
+<strong>חשוב לדעת:</strong><br>
 
-      <p>דרגות, קידומים ותהליכי שירות</p>
+המידע באתר מיועד לשימוש כללי בלבד. יש לפרסם בו רק מידע שאושר לפרסום על ידי הגורמים המוסמכים. אין להעלות מידע מסווג או פרטים אישיים של חיילים.
 
-    </article>
+</div>
 
-    <article class="card">
+<a href="#admin" class="admin-link">כניסת מנהלת</a>
 
-      <div class="symbol">🏁</div>
+<section class="panel hidden" id="admin">
 
-      <h3>שחרור</h3>
+<h2>אזור מנהלת 🔐</h2>
 
-      <p>הכנה לשחרור, מענקים וזכויות</p>
+<div id="loginArea">
 
-    </article>
+<p>הכניסה למערכת הניהול מתבצעת באמצעות קישור חד־פעמי למייל המנהלת.</p>
 
-    <article class="card">
+<input class="field" id="adminEmail" type="email" placeholder="כתובת המייל">
 
-      <div class="symbol">📁</div>
+<button id="sendLogin">שליחת קישור כניסה</button>
 
-      <h3>טפסים ומסמכים</h3>
+<p id="loginMessage" class="status"></p>
 
-      <p>טפסים וקבצים שימושיים להורדה</p>
+</div>
 
-    </article>
+<div id="editorArea" class="hidden">
 
-    <article class="card">
+<p id="adminWelcome" class="status"></p>
 
-      <div class="symbol">🧭</div>
+<h3>הוספת תוכן חדש</h3>
 
-      <h3>מידע למפקד</h3>
+<input class="field" id="contentTitle" placeholder="כותרת התוכן">
 
-      <p>מדריכים, תהליכים ומשימות</p>
+<select class="field" id="contentCategory">
 
-    </article>
+<option>פרט ותנאי שירות</option>
 
-    <article class="card">
+<option>שלישות</option>
 
-      <div class="symbol">📞</div>
+<option>סגל וקצינים</option>
 
-      <h3>אנשי קשר</h3>
+<option>שחרור</option>
 
-      <p>בעלי תפקידים ודרכי התקשרות</p>
+<option>טפסים ומסמכים</option>
 
-    </article>
+<option>מידע למפקד</option>
 
-    <article class="card">
+<option>אנשי קשר</option>
 
-      <div class="symbol">❔</div>
+<option>שאלות נפוצות</option>
 
-      <h3>שאלות נפוצות</h3>
+</select>
 
-      <p>תשובות לשאלות שחוזרות על עצמן</p>
+<textarea class="field" id="contentBody" rows="6" placeholder="כתיבת התוכן..."></textarea>
 
-    </article>
+<label><input type="checkbox" id="publishNow"> לפרסם באתר מיד</label>
 
-  </section>
+<br><br>
 
-  <div class="notice">
+<button id="saveContent">שמירת תוכן</button>
 
-    <strong>חשוב לדעת:</strong><br>
+<button class="secondary" id="cancelEdit">ניקוי טופס</button>
 
-    האתר נמצא בשלבי הקמה. המידע שיופיע בו יפורסם
+<h3>התכנים הקיימים</h3>
 
-    רק לאחר אישור הגורמים המוסמכים.
+<div id="adminList"></div>
 
-  </div>
+<button class="light" id="logout">יציאה מהניהול</button>
+
+</div>
+
+</section>
 
 </main>
 
-<footer>
+<footer>משרד המשא״ן | גדוד 890</footer>
 
-  משרד המשא״ן | גדוד 890
+<script type="module">
 
-</footer>
+import { createClient } from "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm";
 
-<script>
+const supabase = createClient(
 
-function searchCards() {
+"https://adusbxgdrxnsqaqmfyvy.supabase.co",
 
-  const value = document.getElementById("search")
+"sb_publishable_OkxxH_74N_DC7ib_ChgqlQ_TcI8XFs8"
 
-    .value.trim().toLowerCase();
+);
 
-  document.querySelectorAll(".card").forEach(card => {
+const $ = id => document.getElementById(id);
 
-    card.style.display =
+let editingId = null;
 
-      card.innerText.toLowerCase().includes(value)
+$("search").addEventListener("input", filterContent);
 
-      ? "" : "none";
+function filterContent(){
 
-  });
+const value = $("search").value.trim().toLowerCase();
+
+document.querySelectorAll(".card,.content-card").forEach(card=>{
+
+card.style.display = card.innerText.toLowerCase().includes(value) ? "" : "none";
+
+});
 
 }
+
+function makeElement(tag,text,className){
+
+const el=document.createElement(tag);
+
+el.textContent=text || "";
+
+if(className) el.className=className;
+
+return el;
+
+}
+
+async function loadPublished(){
+
+const area=$("publishedContent");
+
+const {data,error}=await supabase.from("site_content")
+
+.select("id,title,category,body")
+
+.eq("is_published",true)
+
+.order("sort_order")
+
+.order("created_at",{ascending:false});
+
+area.replaceChildren();
+
+if(error){
+
+area.textContent="לא ניתן לטעון את התכנים כרגע.";
+
+return;
+
+}
+
+if(!data.length){
+
+area.textContent="תכנים חדשים יופיעו כאן לאחר פרסומם.";
+
+return;
+
+}
+
+data.forEach(item=>{
+
+const card=makeElement("article","","content-card");
+
+card.append(
+
+makeElement("div",item.category,"content-category"),
+
+makeElement("h3",item.title),
+
+makeElement("p",item.body)
+
+);
+
+area.append(card);
+
+});
+
+filterContent();
+
+}
+
+async function checkAdmin(){
+
+const {data:{user}}=await supabase.auth.getUser();
+
+if(!user){
+
+$("loginArea").classList.remove("hidden");
+
+$("editorArea").classList.add("hidden");
+
+return;
+
+}
+
+const {data,error}=await supabase.from("admin_users")
+
+.select("user_id").eq("user_id",user.id).maybeSingle();
+
+if(error || !data){
+
+$("loginMessage").textContent="לחשבון הזה אין הרשאת מנהלת.";
+
+await supabase.auth.signOut();
+
+return;
+
+}
+
+$("loginArea").classList.add("hidden");
+
+$("editorArea").classList.remove("hidden");
+
+$("adminWelcome").textContent="מחוברת כמנהלת: "+user.email;
+
+await loadAdminList();
+
+}
+
+$("sendLogin").addEventListener("click",async()=>{
+
+const email=$("adminEmail").value.trim();
+
+if(!email){$("loginMessage").textContent="יש להזין כתובת מייל.";return;}
+
+$("sendLogin").disabled=true;
+
+$("loginMessage").textContent="שולחת קישור כניסה...";
+
+const {error}=await supabase.auth.signInWithOtp({
+
+email,
+
+options:{
+
+shouldCreateUser:false,
+
+emailRedirectTo:window.location.origin+"/?admin=1"
+
+}
+
+});
+
+$("sendLogin").disabled=false;
+
+$("loginMessage").textContent=error ? error.message : "נשלח קישור למייל. פתחי אותו באותו מכשיר.";
+
+});
+
+async function loadAdminList(){
+
+const list=$("adminList");
+
+list.textContent="טוענת...";
+
+const {data,error}=await supabase.from("site_content")
+
+.select("*").order("created_at",{ascending:false});
+
+list.replaceChildren();
+
+if(error){list.textContent="שגיאה בטעינת התכנים.";return;}
+
+if(!data.length){list.textContent="עדיין לא נוספו תכנים.";return;}
+
+data.forEach(item=>{
+
+const row=makeElement("div","","admin-item");
+
+const title=makeElement("strong",item.title);
+
+const status=makeElement("div",item.is_published?"מפורסם באתר":"טיוטה","status");
+
+const edit=makeElement("button","עריכה");
+
+const toggle=makeElement("button",item.is_published?"הסתרה":"פרסום","secondary");
+
+const del=makeElement("button","מחיקה","light");
+
+edit.addEventListener("click",()=>editItem(item));
+
+toggle.addEventListener("click",()=>toggleItem(item));
+
+del.addEventListener("click",()=>deleteItem(item));
+
+row.append(title,status,edit,toggle,del);
+
+list.append(row);
+
+});
+
+}
+
+function editItem(item){
+
+editingId=item.id;
+
+$("contentTitle").value=item.title;
+
+$("contentCategory").value=item.category;
+
+$("contentBody").value=item.body;
+
+$("publishNow").checked=item.is_published;
+
+$("saveContent").textContent="עדכון תוכן";
+
+window.location.hash="admin";
+
+}
+
+$("cancelEdit").addEventListener("click",clearForm);
+
+function clearForm(){
+
+editingId=null;
+
+$("contentTitle").value="";
+
+$("contentBody").value="";
+
+$("publishNow").checked=false;
+
+$("saveContent").textContent="שמירת תוכן";
+
+}
+
+$("saveContent").addEventListener("click",async()=>{
+
+const title=$("contentTitle").value.trim();
+
+const body=$("contentBody").value.trim();
+
+if(!title || !body){alert("יש למלא כותרת ותוכן.");return;}
+
+const payload={
+
+title,
+
+body,
+
+category:$("contentCategory").value,
+
+is_published:$("publishNow").checked
+
+};
+
+const result=editingId
+
+? await supabase.from("site_content").update(payload).eq("id",editingId)
+
+: await supabase.from("site_content").insert(payload);
+
+if(result.error){alert("השמירה נכשלה: "+result.error.message);return;}
+
+clearForm();
+
+await loadAdminList();
+
+await loadPublished();
+
+alert("התוכן נשמר בהצלחה.");
+
+});
+
+async function toggleItem(item){
+
+const {error}=await supabase.from("site_content")
+
+.update({is_published:!item.is_published}).eq("id",item.id);
+
+if(error){alert(error.message);return;}
+
+await loadAdminList();
+
+await loadPublished();
+
+}
+
+async function deleteItem(item){
+
+if(!confirm("למחוק את התוכן '"+item.title+"'?"))return;
+
+const {error}=await supabase.from("site_content").delete().eq("id",item.id);
+
+if(error){alert(error.message);return;}
+
+await loadAdminList();
+
+await loadPublished();
+
+}
+
+$("logout").addEventListener("click",async()=>{
+
+await supabase.auth.signOut();
+
+clearForm();
+
+await checkAdmin();
+
+});
+
+supabase.auth.onAuthStateChange(async(event)=>{
+
+if(event==="SIGNED_IN") await checkAdmin();
+
+});
+
+if(window.location.hash==="#admin" || window.location.search.includes("admin=1")){
+
+$("admin").classList.remove("hidden");
+
+}
+
+if(window.location.hash==="#admin") $("admin").scrollIntoView();
+
+await loadPublished();
+
+await checkAdmin();
 
 </script>
 
